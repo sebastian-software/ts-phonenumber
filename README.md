@@ -2,7 +2,6 @@
 
 [![Powered by Sebastian Software](https://img.shields.io/badge/Powered%20by-Sebastian%20Software-00718d?style=flat-square)](https://oss.sebastian-software.com)
 [![CI](https://github.com/sebastian-software/ts-phonenumber/actions/workflows/ci.yml/badge.svg)](https://github.com/sebastian-software/ts-phonenumber/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/sebastian-software/ts-phonenumber/branch/main/graph/badge.svg)](https://codecov.io/gh/sebastian-software/ts-phonenumber)
 [![npm version](https://img.shields.io/npm/v/ts-phonenumber.svg)](https://www.npmjs.com/package/ts-phonenumber)
 [![npm downloads](https://img.shields.io/npm/dm/ts-phonenumber.svg)](https://www.npmjs.com/package/ts-phonenumber)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/ts-phonenumber)](https://bundlephobia.com/package/ts-phonenumber)
